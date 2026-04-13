@@ -256,6 +256,8 @@ main.page-content section {
 
 /* Section heading (2) styling. Give good padding on left. */
 h2.sect-title {
+    display: inline-block;
+    width: 100%;
     background: #33333A;
     color: #CCDDFF;
     padding-left: 10px;
