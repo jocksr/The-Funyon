@@ -197,7 +197,7 @@ main.page-content h2.nav-title {
 
 /*  Base styling for sections (cards).
     Borders set individually. Padding to have internal space.
-    Box sizing (link below) calculates padding and border in total width/height.
+    Box sizing (link below) calculates border in total width/height.
     Link: https://www.w3schools.com/css/css3_box-sizing.asp
 */
 main.page-content section {
@@ -211,15 +211,15 @@ main.page-content section {
     padding-right: 4px;
 }
 
-/* Area (section) for per-article/video links. Not displayed by default. */
+/* Area (section) for per-article/video links. */
 .section-nav {
     display: block;
 }
-
+/* Inner section h2. For desktop display. Do not display here. */
 .section-nav-inner {
     display: none;
 }
-
+/* Navigation styling. Display as block. Margin Auto centering. */
 .section-nav nav {
     display: block;
     margin: auto;
@@ -229,7 +229,7 @@ main.page-content section {
     box-sizing: border-box;
     border: thin solid #000;
 }
-
+/* Base styling for h2s in section-nav area. */
 .section-nav h2 {
     text-align: center;
     margin: auto;
@@ -241,19 +241,20 @@ main.page-content section {
     padding: 0;
     margin: 0;
 }
-
+/* Display links as blocks. */
 .section-nav a {
     display: block;
     text-decoration: none;
     color: purple;
     padding: 4px 0;
 }
-
+/* Hover effect for links. */
 .section-nav a:hover {
     color: blue;
     background-color: #BBBBDD;
 }
 
+/* Section heading (2) styling. Give good padding on left. */
 h2.sect-title {
     background: #33333A;
     color: #CCDDFF;
@@ -564,7 +565,7 @@ footer {
         margin: auto;
         width: 100%;
     }
-
+    /* Change section display from outside to inside. (stop displaying outer, display inner). */
     .section-nav-inner {
         display: block;
     }
@@ -589,14 +590,14 @@ footer {
         padding: 0;
         margin: 0;
     }
-
+    /* The link styling. Display as block. */
     .section-nav a {
         display: block;
         text-decoration: none;
         color: purple;
         padding: 4px 0;
     }
-
+    /* Hover effect. */
     .section-nav a:hover {
         color: blue;
         background-color: #BBBBDD;
